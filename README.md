@@ -25,7 +25,7 @@ Using Splunk to query the provided dataset (Windows Vault Web Credentials), I tr
   
 ## Incident Response Lifecycle (Playbook Execution)
 1. Identification and Triage
-   The combination of off hour activity, credential dumping, and defensive evasion confirmed that there was a true positive incident, and not an IT configuration. 
+   - The combination of off hour activity, credential dumping, and defensive evasion confirmed that there was a true positive incident, and not an IT configuration. 
 2. Containment
    - Immediate Action: Isolate the affected workstation from the corporate network to prevent lateral movement
    - Account Actions: Force password resets for pgustavo, terminate active services, and immediately disable the account, wardog. 
